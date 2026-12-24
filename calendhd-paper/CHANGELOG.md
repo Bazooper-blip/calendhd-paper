@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.17.0
+
+- Update larapaper to 0.52.2 ([release notes](https://github.com/usetrmnl/larapaper/releases/tag/0.52.2)).
+
 ## 1.16.0
 
 - Update larapaper to 0.52.1 ([release notes](https://github.com/usetrmnl/larapaper/releases/tag/0.52.1)).

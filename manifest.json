@@ -4,8 +4,8 @@
    "manifests": [
       {
          "mediaType": "application/vnd.oci.image.manifest.v1+json",
-         "size": 8067,
-         "digest": "sha256:27ffc6a658915e52fe52db6006e8d25935e9a7da16b91a5b592389d588029aa0",
+         "size": 8255,
+         "digest": "sha256:7f1dfd17e49b5f1a03bc23f608ba4b2f4ffd8e52f246248919649f086768100b",
          "platform": {
             "architecture": "amd64",
             "os": "linux"
@@ -13,8 +13,8 @@
       },
       {
          "mediaType": "application/vnd.oci.image.manifest.v1+json",
-         "size": 8067,
-         "digest": "sha256:dd46d07777e4a9ffc1f4a8e520aa92d29f05fba91f57976fb33582b78677d57c",
+         "size": 8255,
+         "digest": "sha256:c86240edd409a2c13644e43d807e5c3b2531a5504a1f210e30b2598745f22bbb",
          "platform": {
             "architecture": "arm64",
             "os": "linux"
@@ -23,7 +23,7 @@
       {
          "mediaType": "application/vnd.oci.image.manifest.v1+json",
          "size": 838,
-         "digest": "sha256:887b80520e9e4752e7369a7fadb2644b3ca0ea8377169f392f56546bfbaf930c",
+         "digest": "sha256:cfffc7846a8c181a8b7fb25814ea1e83702fa99c6a98e059add17001f25f68e1",
          "platform": {
             "architecture": "unknown",
             "os": "unknown"
@@ -32,7 +32,7 @@
       {
          "mediaType": "application/vnd.oci.image.manifest.v1+json",
          "size": 838,
-         "digest": "sha256:e2aa9e69d71b9c53c27a404fbe623d7a6b2c92921bbc1c94ccd8cc1176865038",
+         "digest": "sha256:6ae4523f77503d057a9137698a8f5438e30a1e0bd91771283a031e30d5068423",
          "platform": {
             "architecture": "unknown",
             "os": "unknown"
